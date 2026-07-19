@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HAR HOSPITAL</title>
+    <link rel="stylesheet" href="css (2).css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+ 
+    <input type="radio" name="page" id="login" checked hidden>
+    <input type="radio" name="page" id="admin" hidden>
+    <input type="radio" name="page" id="patient" hidden>
+    
+    <input type="radio" name="tab" id="dash" checked hidden>
+    <input type="radio" name="tab" id="data" hidden>
+    <input type="radio" name="tab" id="about" hidden>
+
+    
+    <div class="screen login">
+        <div class="card">
+            <div class="logo">⚕️</div>
+            <h1>HAR HOSPITAL</h1>
+            <p class="tag">Your health is our priorty</p>
+            
+            <div class="btns">
+                <label for="patient" class="btn blue">Patient Portal</label>
+                <label for="admin" class="btn green">Admin Login</label>
+            </div>
+            
+            <p class="credit"><i class="fas fa-code"></i> Huzaifa Abdur Rahman</p>
+            <p class="sub">BS AI | Air University</p>
+        </div>
+    </div>
+
+    <div class="screen admin">
+        <aside>
+            <div class="brand">HAR</div>
+            <p class="role">Administrator</p>
+            
+            <div class="navs">
+                <label for="dash" class="nav"> Dashboard</label>
+                <label for="data" class="nav"> Patients</label>
+                <label for="about" class="nav"> Developer</label>
+                <label for="login" class="nav red"> Logout</label>
+            </div>
+        </aside>
+
+        <main>
+            <header>
+                <h1>Hospital Dashboard</h1>
+                <div class="status">🟢 Online</div>
+            </header>
+
+          
+            <div class="view dash">
+                <div class="grid">
+                    <div class="stat">
+                        <div class="icon blue">🦽</div>
+                        <div class="num">245</div>
+                        <div class="label">Patients</div>
+                    </div>
+                    <div class="stat">
+                        <div class="icon green">🎌</div>
+                        <div class="num">18</div>
+                        <div class="label">Doctors</div>
+                    </div>
+                    <div class="stat">
+                        <div class="icon orange">🛁</div>
+                        <div class="num">92%</div>
+                        <div class="label">Capacity</div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Hospital Utilization</h3>
+                    <div class="bar">
+                        <div class="label">Emergency: 85%</div>
+                        <div class="fill" style="width:85%"></div>
+                    </div>
+                    <div class="bar">
+                        <div class="label">ICU: 40%</div>
+                        <div class="fill" style="width:40%"></div>
+                    </div>
+                </div>
+            </div>
+
+      
+            <div class="view data">
+                <div class="card">
+                    <h3>Patient Records</h3>
+                    <table>
+                        <tr><th>Name</th><th>Condition</th><th>Status</th></tr>
+                        <tr><td>Huzaifa Abdur Rahman</td><td>Back Pain</td><td><span class="tag blue">Active</span></td></tr>
+                        <tr><td>Sarah Khan</td><td>Acute Fever</td><td><span class="tag orange">Pending</span></td></tr>
+                        <tr><td>Ali Ahmed</td><td>Checkup</td><td><span class="tag orange">Recovered</span></td></tr>
+                    </table>
+                </div>
+            </div>
+
+    
+            <div class="view about">
+                <div class="card profile">
+                    <div class="dev">
+                        <img src="capture.jpg" alt="Dev" class="avatar">
+                        <div>
+                            <h2>Huzaifa Abdur Rahman</h2>
+                            <p class="title">Web Developer</p>
+                            <p class="edu">BS Artificial Intelligence</p>
+                            <p class="uni">Air University</p>
+                        </div>
+                    </div>
+                    
+                    <div class="skills">
+                        <h3>Tech Stack</h3>
+                        <div class="tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">dev c++</span>
+                            <span class="tag">System Design</span>
+                            <span class="tag">Web Dev</span>
+                        </div>
+                    </div>
+                    
+                    <div class="footer">
+                        <p>Future of AI</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+
+    <div class="screen patient">
+        <aside>
+            <div class="brand">🕵️ Patient Portal</div>
+            <p class="role">Huzaifa Abdur Rahman</p>
+            
+            <div class="navs">
+                <div class="nav active"> Health</div>
+                <div class="nav">Appointments</div>
+                <div class="nav"> Medicines</div>
+                <label for="login" class="nav red"> Logout</label>
+            </div>
+        </aside>
+
+        <main>
+            <header>
+                <h1>My Health Dashboard</h1>
+                <div class="status green">🟢 Stable</div>
+            </header>
+
+            <div class="grid">
+                <div class="card">
+                    <div class="icon blue"></div>
+                    <h3>Doctor</h3>
+                    <p>Dr. Sarah Khan</p>
+                </div>
+                <div class="card">
+                    <div class="icon green"></div>
+                    <h3>Next Visit</h3>
+                    <p>Jan 22, 2025</p>
+                </div>
+                <div class="card">
+                    <div class="icon orange"></div>
+                    <h3>Medicines</h3>
+                    <p>2 Active</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Medical History</h3>
+                <table>
+                    <tr><th>Date</th><th>Doctor</th><th>Diagnosis</th></tr>
+                    <tr><td>15 Dec 2024</td><td>Dr. Arshad</td><td>General Checkup</td></tr>
+                    <tr><td>2 Nov 2024</td><td>Dr. Sarah</td><td>Migraine</td></tr>
+                </table>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
